@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小学班主任工作台</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div class="sidebar-mask" id="sidebarMask"></div>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">班</div>
+        <div class="brand-text">
+          <div class="brand-title">小学班主任工作台</div>
+          <div class="brand-sub" id="brandSub">2026-2027 学年</div>
+        </div>
+      </div>
+      <nav class="side-nav" id="sideNav">
+        <button class="nav-item is-active" data-tab="home" data-icon="home"><span>首页工作台</span></button>
+        <button class="nav-item" data-tab="roster" data-icon="users"><span>学生花名册</span></button>
+        <button class="nav-item" data-tab="seats" data-icon="grid"><span>班级座位表</span></button>
+        <button class="nav-item" data-tab="timetable" data-icon="calendar"><span>课程表</span></button>
+        <button class="nav-item" data-tab="duty" data-icon="clipboard"><span>值日表</span></button>
+        <button class="nav-item" data-tab="homework" data-icon="book"><span>作业与考勤</span></button>
+        <button class="nav-item" data-tab="grades" data-icon="chart"><span>成绩分析</span></button>
+        <button class="nav-item" data-tab="parents" data-icon="phone"><span>家长联系</span></button>
+        <button class="nav-item" data-tab="committee" data-icon="star"><span>班委分工</span></button>
+        <button class="nav-item" data-tab="notices" data-icon="bell"><span>通知与备忘</span></button>
+        <button class="nav-item" data-tab="violations" data-icon="alert"><span>违纪记录</span></button>
+        <button class="nav-item" data-tab="talks" data-icon="mail"><span>谈话记录</span></button>
+        <button class="nav-item" data-tab="works" data-icon="clock"><span>工作留痕</span></button>
+        <button class="nav-item" data-tab="leaves" data-icon="shield"><span>请假管理</span></button>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="ghost-btn" data-action="open-data" data-icon="settings"><span>数据管理</span></button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-menu-btn" id="menuBtn" data-icon="menu" aria-label="打开菜单"></button>
+          <div class="date-block">
+            <div class="date-main" id="dateMain"></div>
+            <div class="date-sub" id="dateSub"></div>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="search-box">
+            <span class="search-icon" data-icon="search"></span>
+            <input id="globalSearch" type="search" placeholder="搜索学生、家长或通知" autocomplete="off">
+          </div>
+          <button class="icon-btn" data-action="quick-add" data-icon="plus" aria-label="添加学生" title="添加学生"></button>
+          <button class="icon-btn" data-action="quick-attendance" data-icon="check" aria-label="记考勤" title="记考勤"></button>
+          <button class="icon-btn" data-action="quick-notice" data-icon="bell" aria-label="发通知" title="发通知"></button>
+          <button class="btn primary hide-sm" data-action="quick-export"><span class="btn-icon" data-icon="download"></span>导出数据</button>
+        </div>
+      </header>
+      <main class="content" id="content"></main>
+    </div>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="toastRoot" class="toast-root" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
